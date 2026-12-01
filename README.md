@@ -53,6 +53,18 @@ cloud account, no driver, no Python: one native program.
 > **untested**. Bold/italic font families are currently discovered in the Windows font folder; on other systems the
 > built-in font is used.
 
+## Download
+
+Grab the latest ready-to-run Windows build from the
+**[Releases page](https://github.com/theMsfx/ppX6Edit/releases/latest)**:
+
+1. Download `ppX6Edit-v<version>-windows-x64.zip` and unzip it anywhere.
+2. Start `ppX6Edit.exe`. There is nothing to install.
+
+The program is not code-signed, so Windows SmartScreen may show a warning the first time: click
+**More info > Run anyway**. Prefer to check it yourself? Every release lists a SHA-256 checksum, and you can
+always [build it from source](#building-from-source).
+
 ## Building from source
 
 ### 1. Install the tools
@@ -171,6 +183,11 @@ and generate with scripts. See [`examples/demo-label.json`](examples/demo-label.
 | QR code does not scan | Make it larger, raise the darkness, or shorten the data |
 | Text wraps differently than expected | The preview in the print dialog is exactly what gets printed: trust it over the canvas |
 | Bold / italic is greyed out | Pick a font family other than *Default* (system fonts are read from the Windows font folder) |
+
+## Related projects
+
+- **[ppX6Tool](https://github.com/theMsfx/ppX6Tool)**: the command-line companion for the same printer. Print text,
+  images and QR codes straight from the terminal or from your own scripts.
 
 ## Roadmap
 
