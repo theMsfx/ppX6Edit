@@ -1,0 +1,221 @@
+{
+  "width": 384.0,
+  "height": 300.0,
+  "objects": [
+    {
+      "id": "24cb28d2-a934-40fa-88b9-9f5647d35afc",
+      "object_type": "Rectangle",
+      "bounds": {
+        "min_x": 12,
+        "min_y": 12,
+        "max_x": 372,
+        "max_y": 80
+      },
+      "image_data": null,
+      "text_content": null,
+      "text_color": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      "text_font_size": 28.0,
+      "rect_fill_color": {
+        "r": 225,
+        "g": 225,
+        "b": 225,
+        "a": 255
+      },
+      "stroke_color": {
+        "r": 40,
+        "g": 44,
+        "b": 56,
+        "a": 255
+      },
+      "stroke_width": 3.0,
+      "corner_radius": 14.0,
+      "flip": false,
+      "text_align": "Left",
+      "text_valign": "Top",
+      "font_family": "Arial",
+      "bold": false,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "ba79952c-ccc4-4c5d-b2e4-188e8636de1a",
+      "object_type": "Text",
+      "bounds": {
+        "min_x": 12,
+        "min_y": 12,
+        "max_x": 372,
+        "max_y": 80
+      },
+      "image_data": null,
+      "text_content": "ppX6Edit",
+      "text_color": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      "text_font_size": 38.0,
+      "rect_fill_color": null,
+      "stroke_color": {
+        "r": 40,
+        "g": 44,
+        "b": 56,
+        "a": 255
+      },
+      "stroke_width": 2.0,
+      "corner_radius": 0.0,
+      "flip": false,
+      "text_align": "Center",
+      "text_valign": "Middle",
+      "font_family": "Arial",
+      "bold": true,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "e0df4114-8e85-4af3-87e0-8f48646c567d",
+      "object_type": "Text",
+      "bounds": {
+        "min_x": 12,
+        "min_y": 88,
+        "max_x": 372,
+        "max_y": 122
+      },
+      "image_data": null,
+      "text_content": "Design it. Print it.",
+      "text_color": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      "text_font_size": 22.0,
+      "rect_fill_color": null,
+      "stroke_color": {
+        "r": 40,
+        "g": 44,
+        "b": 56,
+        "a": 255
+      },
+      "stroke_width": 2.0,
+      "corner_radius": 0.0,
+      "flip": false,
+      "text_align": "Center",
+      "text_valign": "Middle",
+      "font_family": "Arial",
+      "bold": false,
+      "italic": true,
+      "rotation": 0
+    },
+    {
+      "id": "309096b5-6f67-4ee8-95b5-9ad8bbf37618",
+      "object_type": "Line",
+      "bounds": {
+        "min_x": 24,
+        "min_y": 130,
+        "max_x": 360,
+        "max_y": 130
+      },
+      "image_data": null,
+      "text_content": null,
+      "text_color": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      "text_font_size": 28.0,
+      "rect_fill_color": null,
+      "stroke_color": {
+        "r": 40,
+        "g": 44,
+        "b": 56,
+        "a": 255
+      },
+      "stroke_width": 2.0,
+      "corner_radius": 0.0,
+      "flip": false,
+      "text_align": "Left",
+      "text_valign": "Top",
+      "font_family": "Arial",
+      "bold": false,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "8056c168-c202-47cf-8cf7-562b1b45c438",
+      "object_type": "QrCode",
+      "bounds": {
+        "min_x": 24,
+        "min_y": 142,
+        "max_x": 168,
+        "max_y": 286
+      },
+      "image_data": null,
+      "text_content": "https://buymeacoffee.com/themsfx",
+      "text_color": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      "text_font_size": 28.0,
+      "rect_fill_color": null,
+      "stroke_color": {
+        "r": 40,
+        "g": 44,
+        "b": 56,
+        "a": 255
+      },
+      "stroke_width": 2.0,
+      "corner_radius": 0.0,
+      "flip": false,
+      "text_align": "Left",
+      "text_valign": "Top",
+      "font_family": "Arial",
+      "bold": false,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "b2daabc0-3300-4711-8c83-4d0ab324cc1c",
+      "object_type": "Text",
+      "bounds": {
+        "min_x": 184,
+        "min_y": 150,
+        "max_x": 366,
+        "max_y": 278
+      },
+      "image_data": null,
+      "text_content": "Scan to buy me a coffee",
+      "text_color": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      "text_font_size": 26.0,
+      "rect_fill_color": null,
+      "stroke_color": {
+        "r": 40,
+        "g": 44,
+        "b": 56,
+        "a": 255
+      },
+      "stroke_width": 2.0,
+      "corner_radius": 0.0,
+      "flip": false,
+      "text_align": "Center",
+      "text_valign": "Middle",
+      "font_family": "Arial",
+      "bold": true,
+      "italic": false,
+      "rotation": 0
+    }
+  ]
+}

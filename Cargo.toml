@@ -1,0 +1,24 @@
+[package]
+name = "ppX6Edit"
+version = "0.1.0"
+edition = "2021"
+description = "WYSIWYG label and graphics editor for the Mafiti Portable Printer X6 thermal printer, with built-in Bluetooth printing"
+license = "MIT"
+readme = "README.md"
+keywords = ["thermal-printer", "bluetooth", "label", "editor", "egui"]
+categories = ["graphics", "gui"]
+
+[dependencies]
+eframe = "0.28"
+egui = "0.28"
+serde = { version = "1.0", features = ["derive", "rc"] }
+serde_json = "1.0"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "bmp", "tiff"] }
+uuid = { version = "1.0", features = ["v4", "serde"] }
+rfd = "0.12"
+base64 = "0.22"
+ab_glyph = "0.2"
+qrcode = { version = "0.14", default-features = false }
+btleplug = "0.11"
+tokio = { version = "1", features = ["rt-multi-thread", "time", "macros"] }
+futures = "0.3"
