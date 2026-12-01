@@ -1,0 +1,361 @@
+{
+  "width": 384.0,
+  "height": 356.0,
+  "objects": [
+    {
+      "id": "fbfb5af1-29a6-4400-a898-d00ca1e2beea",
+      "object_type": "Rectangle",
+      "bounds": {
+        "min_x": 12,
+        "min_y": 12,
+        "max_x": 372,
+        "max_y": 80
+      },
+      "image_data": null,
+      "text_content": null,
+      "text_color": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      "text_font_size": 28.0,
+      "rect_fill_color": {
+        "r": 225,
+        "g": 225,
+        "b": 225,
+        "a": 255
+      },
+      "stroke_color": {
+        "r": 40,
+        "g": 44,
+        "b": 56,
+        "a": 255
+      },
+      "stroke_width": 3.0,
+      "corner_radius": 14.0,
+      "flip": false,
+      "text_align": "Left",
+      "text_valign": "Top",
+      "font_family": "Arial",
+      "bold": false,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "197a7e2e-a123-43f7-b13c-461c2bb036e4",
+      "object_type": "Text",
+      "bounds": {
+        "min_x": 12,
+        "min_y": 12,
+        "max_x": 372,
+        "max_y": 80
+      },
+      "image_data": null,
+      "text_content": "ppX6Edit",
+      "text_color": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      "text_font_size": 38.0,
+      "rect_fill_color": null,
+      "stroke_color": {
+        "r": 40,
+        "g": 44,
+        "b": 56,
+        "a": 255
+      },
+      "stroke_width": 2.0,
+      "corner_radius": 0.0,
+      "flip": false,
+      "text_align": "Center",
+      "text_valign": "Middle",
+      "font_family": "Arial",
+      "bold": true,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "f41196e9-2f33-464c-bf7a-6ae6e5d268d3",
+      "object_type": "Text",
+      "bounds": {
+        "min_x": 12,
+        "min_y": 88,
+        "max_x": 372,
+        "max_y": 122
+      },
+      "image_data": null,
+      "text_content": "Design it. Print it.",
+      "text_color": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      "text_font_size": 22.0,
+      "rect_fill_color": null,
+      "stroke_color": {
+        "r": 40,
+        "g": 44,
+        "b": 56,
+        "a": 255
+      },
+      "stroke_width": 2.0,
+      "corner_radius": 0.0,
+      "flip": false,
+      "text_align": "Center",
+      "text_valign": "Middle",
+      "font_family": "Arial",
+      "bold": false,
+      "italic": true,
+      "rotation": 0
+    },
+    {
+      "id": "d031a877-0f30-42d5-a94a-7b5d4791726f",
+      "object_type": "Line",
+      "bounds": {
+        "min_x": 24,
+        "min_y": 130,
+        "max_x": 360,
+        "max_y": 130
+      },
+      "image_data": null,
+      "text_content": null,
+      "text_color": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      "text_font_size": 28.0,
+      "rect_fill_color": null,
+      "stroke_color": {
+        "r": 40,
+        "g": 44,
+        "b": 56,
+        "a": 255
+      },
+      "stroke_width": 2.0,
+      "corner_radius": 0.0,
+      "flip": false,
+      "text_align": "Left",
+      "text_valign": "Top",
+      "font_family": "Arial",
+      "bold": false,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "3e041e4b-d3da-4365-a243-37ab481364a6",
+      "object_type": "QrCode",
+      "bounds": {
+        "min_x": 24,
+        "min_y": 142,
+        "max_x": 176,
+        "max_y": 294
+      },
+      "image_data": null,
+      "text_content": "https://buymeacoffee.com/themsfx",
+      "text_color": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      "text_font_size": 28.0,
+      "rect_fill_color": null,
+      "stroke_color": {
+        "r": 40,
+        "g": 44,
+        "b": 56,
+        "a": 255
+      },
+      "stroke_width": 2.0,
+      "corner_radius": 0.0,
+      "flip": false,
+      "text_align": "Left",
+      "text_valign": "Top",
+      "font_family": "Arial",
+      "bold": false,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "69a1b175-c242-45dc-a166-bf7b693f1d0a",
+      "object_type": "Text",
+      "bounds": {
+        "min_x": 12,
+        "min_y": 296,
+        "max_x": 188,
+        "max_y": 326
+      },
+      "image_data": null,
+      "text_content": "Buy me a coffee",
+      "text_color": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      "text_font_size": 18.0,
+      "rect_fill_color": null,
+      "stroke_color": {
+        "r": 40,
+        "g": 44,
+        "b": 56,
+        "a": 255
+      },
+      "stroke_width": 2.0,
+      "corner_radius": 0.0,
+      "flip": false,
+      "text_align": "Center",
+      "text_valign": "Middle",
+      "font_family": "Arial",
+      "bold": true,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "ee0ddf37-1c4e-48cf-9690-580ccce051dc",
+      "object_type": "Text",
+      "bounds": {
+        "min_x": 12,
+        "min_y": 326,
+        "max_x": 188,
+        "max_y": 346
+      },
+      "image_data": null,
+      "text_content": "buymeacoffee.com/themsfx",
+      "text_color": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      "text_font_size": 12.0,
+      "rect_fill_color": null,
+      "stroke_color": {
+        "r": 40,
+        "g": 44,
+        "b": 56,
+        "a": 255
+      },
+      "stroke_width": 2.0,
+      "corner_radius": 0.0,
+      "flip": false,
+      "text_align": "Center",
+      "text_valign": "Middle",
+      "font_family": "Arial",
+      "bold": false,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "931c063d-a236-4391-8a5b-1758009b676d",
+      "object_type": "QrCode",
+      "bounds": {
+        "min_x": 208,
+        "min_y": 142,
+        "max_x": 360,
+        "max_y": 294
+      },
+      "image_data": null,
+      "text_content": "https://ko-fi.com/themsfx",
+      "text_color": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      "text_font_size": 28.0,
+      "rect_fill_color": null,
+      "stroke_color": {
+        "r": 40,
+        "g": 44,
+        "b": 56,
+        "a": 255
+      },
+      "stroke_width": 2.0,
+      "corner_radius": 0.0,
+      "flip": false,
+      "text_align": "Left",
+      "text_valign": "Top",
+      "font_family": "Arial",
+      "bold": false,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "31d72f82-13e6-4863-95a0-9616c5e422c0",
+      "object_type": "Text",
+      "bounds": {
+        "min_x": 196,
+        "min_y": 296,
+        "max_x": 372,
+        "max_y": 326
+      },
+      "image_data": null,
+      "text_content": "Support on Ko-fi",
+      "text_color": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      "text_font_size": 18.0,
+      "rect_fill_color": null,
+      "stroke_color": {
+        "r": 40,
+        "g": 44,
+        "b": 56,
+        "a": 255
+      },
+      "stroke_width": 2.0,
+      "corner_radius": 0.0,
+      "flip": false,
+      "text_align": "Center",
+      "text_valign": "Middle",
+      "font_family": "Arial",
+      "bold": true,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "fa68021e-e040-4486-b0ff-38bf3ca2157c",
+      "object_type": "Text",
+      "bounds": {
+        "min_x": 196,
+        "min_y": 326,
+        "max_x": 372,
+        "max_y": 346
+      },
+      "image_data": null,
+      "text_content": "ko-fi.com/themsfx",
+      "text_color": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+      },
+      "text_font_size": 12.0,
+      "rect_fill_color": null,
+      "stroke_color": {
+        "r": 40,
+        "g": 44,
+        "b": 56,
+        "a": 255
+      },
+      "stroke_width": 2.0,
+      "corner_radius": 0.0,
+      "flip": false,
+      "text_align": "Center",
+      "text_valign": "Middle",
+      "font_family": "Arial",
+      "bold": false,
+      "italic": false,
+      "rotation": 0
+    }
+  ]
+}

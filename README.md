@@ -107,7 +107,7 @@ preview, so use `--release` for everyday work.
 4. Press **`Ctrl+P`** to open the print dialog and check the preview.
 5. Switch the printer on and click **Print**.
 
-Want something to play with? Open **`examples/demo-label.json`** with `Ctrl+O`.
+Want something to play with? Open **`examples/demo-label.json`** (a simple label) or **`examples/support-label.json`** (two QR codes with captions) with `Ctrl+O`.
 
 ### Printing
 

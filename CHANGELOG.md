@@ -6,6 +6,9 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+- `examples/support-label.json`: a label with two QR codes (Buy Me a Coffee and Ko-fi).
+
 ## [0.1.0] - 2026-12-01
 
 First public release.
